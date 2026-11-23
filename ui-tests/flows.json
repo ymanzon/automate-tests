@@ -42,12 +42,12 @@
     },
     {
       "created": 1794934809541,
-      "csv": "Lista_de_eventos_deportivos_en_meico_del_2026_y_2027\nCopa MX 2026\nLiga MX Clausura 2026\nCampeonato Nacional de Fútbol 2026\nCopa de México 2027\nLiga MX Apertura 2027\nCampeonato Nacional de Béisbol 2026\nCampeonato Nacional de Hockey 2027\nCampeonato Nacional de Natación 2026\nCopa Nacional de Tenis 2027\nCampeonato Nacional de Baloncesto 2027",
-      "dataRows": 10,
+      "csv": "lista_de_nombres_raros_de_personas_mexicanas\nXóchitl Tlaloc\nCacahuate Pérez\nZócalo Martínez\nQuetzalcóatl Rodríguez\nYacatecuhtli García\nTlacaztli González\nOcelotl López\nMictlan Castillo\nXimene López\nTlahuizcalpán Hernández\nCoatl y Coyote Álvarez\nIxtlilpan Mendoza\nChalchiuhtlicue Salazar\nPopocatépetl Fernández\nXólotl Torres\nTonatiuh Villanueva\nQuetzalli Zúñiga\nXochipilli Moreno\nCuauhtémoc Márquez\nTeucer Aguirre",
+      "dataRows": 20,
       "dataSource": "ai",
       "id": "e9ntpo51",
       "name": "REWARDS (IA 1)",
-      "script": "goto(\"https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN\")\nfill(\"#sb_form_q\", \"\")\ntype(\"#sb_form_q\", \"{Lista_de_eventos_deportivos_en_meico_del_2026_y_2027}\")\npress(\"Enter\", \"#sb_form_q\")\nwait_url(\"/search\")\nsleep({random(10,15)})"
+      "script": "goto(\"https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN\")\nfill(\"#sb_form_q\", \"\")\ntype(\"#sb_form_q\", \"quien es '{lista_de_nombres_raros_de_personas_mexicanas}'\")\npress(\"Enter\", \"#sb_form_q\")\nwait_url(\"/search\")\nsleep({random(10,15)})"
     }
   ],
   "plugins": [

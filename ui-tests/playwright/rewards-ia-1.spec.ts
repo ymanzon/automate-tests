@@ -80,16 +80,26 @@ const lib = (function makeLib(R) {
 
 // Datos: se ejecuta el test una vez por fila. Edita este arreglo o cárgalo desde tu propio CSV.
 const rows: Record<string, string>[] = [
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Copa MX 2026"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Liga MX Clausura 2026"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Campeonato Nacional de Fútbol 2026"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Copa de México 2027"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Liga MX Apertura 2027"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Campeonato Nacional de Béisbol 2026"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Campeonato Nacional de Hockey 2027"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Campeonato Nacional de Natación 2026"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Copa Nacional de Tenis 2027"},
-  {"Lista_de_eventos_deportivos_en_meico_del_2026_y_2027":"Campeonato Nacional de Baloncesto 2027"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Xóchitl Tlaloc"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Cacahuate Pérez"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Zócalo Martínez"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Quetzalcóatl Rodríguez"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Yacatecuhtli García"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Tlacaztli González"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Ocelotl López"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Mictlan Castillo"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Ximene López"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Tlahuizcalpán Hernández"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Coatl y Coyote Álvarez"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Ixtlilpan Mendoza"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Chalchiuhtlicue Salazar"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Popocatépetl Fernández"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Xólotl Torres"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Tonatiuh Villanueva"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Quetzalli Zúñiga"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Xochipilli Moreno"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Cuauhtémoc Márquez"},
+  {"lista_de_nombres_raros_de_personas_mexicanas":"Teucer Aguirre"},
 ];
 
 for (const [i, rowVars] of rows.entries()) {
@@ -97,7 +107,7 @@ for (const [i, rowVars] of rows.entries()) {
     const vars: Record<string, any> = { ...rowVars, row: i + 1, rows: rows.length, seed: 0 };
     await page.goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN");
     await page.locator("#sb_form_q").first().fill("");
-    await page.locator("#sb_form_q").first().pressSequentially(`${lib.str(vars.Lista_de_eventos_deportivos_en_meico_del_2026_y_2027)}`, { delay: 50 });
+    await page.locator("#sb_form_q").first().pressSequentially(`quien es '${lib.str(vars.lista_de_nombres_raros_de_personas_mexicanas)}'`, { delay: 50 });
     await page.locator("#sb_form_q").first().press("Enter");
     await page.waitForURL(new RegExp("/search"));
     await page.waitForTimeout(Math.round(Number(lib.random(10, 15)) * 1000));

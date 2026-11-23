@@ -1,6 +1,6 @@
 goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN")
 fill("#sb_form_q", "")
-type("#sb_form_q", "{Lista_de_eventos_deportivos_en_meico_del_2026_y_2027}")
+type("#sb_form_q", "quien es '{lista_de_nombres_raros_de_personas_mexicanas}'")
 press("Enter", "#sb_form_q")
 wait_url("/search")
 sleep({random(10,15)})

@@ -1,7 +1,41 @@
 {
  "v": 1,
- "updated": 1795228870390,
+ "updated": 1795465669003,
  "runs": [
+  {
+   "id": "nq3c44rc",
+   "flowId": "e9ntpo51",
+   "flowName": "REWARDS (IA 1)",
+   "startedAt": 1795465267561,
+   "ms": 358388,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 20,
+    "rows": 20,
+    "skipped": 0,
+    "steps": 6,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "b1icvpx7",
+   "flowId": "e9ntpo51",
+   "flowName": "REWARDS (IA 1)",
+   "startedAt": 1795379223542,
+   "ms": 390841,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 20,
+    "rows": 20,
+    "skipped": 0,
+    "steps": 6,
+    "stopped": 0
+   }
+  },
   {
    "id": "17963n78",
    "flowId": "e9ntpo51",
