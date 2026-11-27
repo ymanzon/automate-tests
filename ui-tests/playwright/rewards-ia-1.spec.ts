@@ -80,26 +80,16 @@ const lib = (function makeLib(R) {
 
 // Datos: se ejecuta el test una vez por fila. Edita este arreglo o cárgalo desde tu propio CSV.
 const rows: Record<string, string>[] = [
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Xóchitl Tlaloc"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Cacahuate Pérez"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Zócalo Martínez"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Quetzalcóatl Rodríguez"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Yacatecuhtli García"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Tlacaztli González"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Ocelotl López"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Mictlan Castillo"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Ximene López"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Tlahuizcalpán Hernández"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Coatl y Coyote Álvarez"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Ixtlilpan Mendoza"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Chalchiuhtlicue Salazar"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Popocatépetl Fernández"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Xólotl Torres"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Tonatiuh Villanueva"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Quetzalli Zúñiga"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Xochipilli Moreno"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Cuauhtémoc Márquez"},
-  {"lista_de_nombres_raros_de_personas_mexicanas":"Teucer Aguirre"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mexico City,Guadalajara,Tijuana,Mérida"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Puebla,Monterrey,Cancun,Toluca"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Oaxaca,Chihuahua,San Luis Potosi,Queretaro"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mérida,Guadalajara,Chihuahua,Monterrey"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Cancun,Toluca,Queretaro,Veracruz"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Monterrey,Mérida,Toluca,Guadalajara"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Puebla,San Luis Potosi,Veracruz,Mérida"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Queretaro,Monterrey,Guadalajara,Veracruz"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mexico City,Cancun,Toluca,Chihuahua"},
+  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Oaxaca,Monterrey,San Luis Potosi,Veracruz"},
 ];
 
 for (const [i, rowVars] of rows.entries()) {
@@ -107,7 +97,7 @@ for (const [i, rowVars] of rows.entries()) {
     const vars: Record<string, any> = { ...rowVars, row: i + 1, rows: rows.length, seed: 0 };
     await page.goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN");
     await page.locator("#sb_form_q").first().fill("");
-    await page.locator("#sb_form_q").first().pressSequentially(`quien es '${lib.str(vars.lista_de_nombres_raros_de_personas_mexicanas)}'`, { delay: 50 });
+    await page.locator("#sb_form_q").first().pressSequentially(`informacion de '${lib.str(vars.listado_de_ciudades_para_visitar_en_mexico_con_monumentos)}'`, { delay: 50 });
     await page.locator("#sb_form_q").first().press("Enter");
     await page.waitForURL(new RegExp("/search"));
     await page.waitForTimeout(Math.round(Number(lib.random(10, 15)) * 1000));
