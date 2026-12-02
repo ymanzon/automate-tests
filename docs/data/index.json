@@ -1,7 +1,128 @@
 {
  "v": 1,
- "updated": 1796171154136,
+ "updated": 1796239287090,
  "runs": [
+  {
+   "id": "5q9gxtdt",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796239127764,
+   "ms": 12849,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "f2m9nizb",
+   "flowId": "jqw3j2wr",
+   "flowName": "Flujo 02/12/26, 1:13 p.m.",
+   "startedAt": 1796238890628,
+   "ms": 16551,
+   "status": "failed",
+   "error": "Paso 15 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: http://localhost:3000/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 0,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "webt7p75",
+   "flowId": "yl7jcvbr",
+   "flowName": "Flujo 02/12/26, 1:08 p.m.",
+   "startedAt": 1796238815609,
+   "ms": 11292,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 16,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "wkz6by5y",
+   "flowId": "yl7jcvbr",
+   "flowName": "Flujo 02/12/26, 1:08 p.m.",
+   "startedAt": 1796238747140,
+   "ms": 11200,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 16,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "cbe1s17o",
+   "flowId": "agh40t5e",
+   "flowName": "Flujo nuevo",
+   "startedAt": 1796237729064,
+   "ms": 497865,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 24,
+    "rows": 24,
+    "skipped": 0,
+    "steps": 32,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "oi1d8xzj",
+   "flowId": "agh40t5e",
+   "flowName": "Flujo nuevo",
+   "startedAt": 1796237514431,
+   "ms": 37152,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 3,
+    "rows": 3,
+    "skipped": 0,
+    "steps": 32,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "9r4szmn2",
+   "flowId": "agh40t5e",
+   "flowName": "Flujo nuevo",
+   "startedAt": 1796172966645,
+   "ms": 29440,
+   "status": "failed",
+   "error": "Fila 1: Paso 11 (wait_url(\"/seguridad/usuarios\")): La URL no contiene \"/seguridad/usuarios\" (actual: https://recaudo-qroo-dev.transporte.mrptechnology.mx/)",
+   "stats": {
+    "failed": 1,
+    "healed": 2,
+    "passed": 0,
+    "rows": 3,
+    "skipped": 2,
+    "steps": 32,
+    "stopped": 0
+   }
+  },
   {
    "id": "zu15lc24",
    "flowId": "e9ntpo51",

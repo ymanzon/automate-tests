@@ -12,9 +12,12 @@
     },
     {
       "created": 1794552323345,
+      "csv": "nombres,apellidos,correo,telefono,usuario\nCarlos,Hernandez,carlos.hernandez1@example.com,5512000001,chernandez\nMaria,Gonzalez,maria.gonzalez2@example.com,5512000002,mgonzalez\nLuis,Ramirez,luis.ramirez3@example.com,5512000003,lramirez\nAndrea,Torres,andrea.torres4@example.com,5512000004,atorres\nPedro,Sanchez,pedro.sanchez5@example.com,5512000005,psanchez\nLucia,Martinez,lucia.martinez6@example.com,5512000006,lmartinez\nFrancisco,Delgado,francisco.delgado7@example.com,5512000007,fdelgado\nGabriela,Ortiz,gabriela.ortiz8@example.com,5512000008,gortiz\nManuel,Cruz,manuel.cruz9@example.com,5512000009,mcruz\nRosa,Pineda,rosa.pineda10@example.com,5512000010,rpineda\nMiguel,Flores,miguel.flores11@example.com,5512000011,mflores\nTeresa,Gutierrez,teresa.gutierrez12@example.com,5512000012,tgu\nJose,Castillo,jose.castillo13@example.com,5512000013,jcastillo\nElena,Vargas,elena.vargas14@example.com,5512000014,evargas\nArturo,Morales,arturo.morales15@example.com,5512000015,amorales\nPatricia,Jimenez,patricia.jimenez16@example.com,5512000016,pjimenez\nRicardo,Ortega,ricardo.ortega17@example.com,5512000017,roortega\nSandra,Rojas,sandra.rojas18@example.com,5512000018,srojas\nAndres,Lozano,andres.lozano19@example.com,5512000019,alozano\nVeronica,Salazar,veronica.salazar20@example.com,5512000020,vsalazar\nFernando,Aragon,fernando.aragon21@example.com,5512000021,faragon\nClaudia,Duarte,claudia.duarte22@example.com,5512000022,cduarte\nSergio,Herrera,sergio.herrera23@example.com,5512000023,sherrera\nBeatriz,Castillo,,,",
+      "dataRows": 30,
+      "dataSource": "ai",
       "id": "agh40t5e",
       "name": "Flujo nuevo",
-      "script": ""
+      "script": "goto(\"https://recaudo-qroo-dev.transporte.mrptechnology.mx/login\")\nfill(\"input[name=\\\"username\\\"]\", \"superadmin\")\npress(\"Tab\", \"input[name=\\\"username\\\"]\")\nfill(\"input[name=\\\"password\\\"]\", \"superadmin\")\npress(\"Tab\", \"input[name=\\\"password\\\"]\")\npress(\"Tab\", \"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > form > div > div:nth-of-type(1) > div:nth-of-type(4) > a\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > form > div > div:nth-of-type(1) > div:nth-of-type(5) > button\")\nwait_url(\"https://recaudo-qroo-dev.transporte.mrptechnology.mx/\")\nclick(\"#root > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(9) > div\")\nclick(\"#root > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul > div:nth-of-type(9) > div > div > ul > a:nth-of-type(1) > li > div\")\nwait_url(\"/seguridad/usuarios\")\nclick(\"#root > div.transporte-dashboard > div.content > div.transporte-elementos > div > div > header > div > button:nth-child(2)\")\nfill(\"input[name=\\\"nombres\\\"]\", \"{nombres}\")\npress(\"Tab\", \"input[name=\\\"nombres\\\"]\")\nfill(\"input[name=\\\"apellidos\\\"]\", \"{apellidos}\")\npress(\"Tab\", \"input[name=\\\"apellidos\\\"]\")\nfill(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(4) > div > div > input\", \"{correo}\")\npress(\"Tab\", \"body > div:nth-of-type(2) > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(4) > div > div > input\")\nfill(\"input[name=\\\"telefono\\\"]\", \"{telefono}\")\npress(\"Tab\", \"input[name=\\\"telefono\\\"]\")\nfill(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(8) > div > div > input\", \"{usuario}\")\npress(\"Tab\", \"body > div:nth-of-type(2) > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(8) > div > div > input\")\nfill(\"input[name=\\\"password\\\"]\", \"Qw1!1234\")\npress(\"Tab\", \"input[name=\\\"password\\\"]\")\npress(\"ArrowDown\", \"body > div:nth-of-type(2) > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(10) > div > div > div\")\npress(\"ArrowDown\", \"#menu-idPerfil > div:nth-of-type(3) > ul > li:nth-of-type(1)\")\npress(\"ArrowDown\", \"#menu-idPerfil > div:nth-of-type(3) > ul > li:nth-of-type(2)\")\npress(\"Enter\", \"#menu-idPerfil > div:nth-of-type(3) > ul > li:nth-of-type(3)\")\nclick(\"text='Crear'\")\nsleep(1.5)\nclick(\"#root > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > button\")\nwait_url(\"/login\")"
     },
     {
       "created": 1794934809537,
@@ -48,6 +51,607 @@
       "id": "e9ntpo51",
       "name": "REWARDS (IA 1)",
       "script": "goto(\"https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN\")\nfill(\"#sb_form_q\", \"\")\ntype(\"#sb_form_q\", \"cuando fue creada la ciudad de '{lista_ciudades_mas_importantes_geopoliticos}'\")\npress(\"Enter\", \"#sb_form_q\")\nwait_url(\"/search\")\nsleep({random(15,20)})"
+    },
+    {
+      "created": 1796238401431,
+      "id": "8rfgixco",
+      "name": "Flujo nuevo",
+      "script": ""
+    },
+    {
+      "created": 1796238420519,
+      "fp": {
+        "#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Recargar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(10) > div": {
+          "alts": [],
+          "attrs": {},
+          "cls": [
+            "MuiBox-root",
+            "css-11mn6qt"
+          ],
+          "label": "",
+          "tag": "div",
+          "text": "PROCEDER AL PAGO"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0104"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1995"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeSmall",
+            "MuiButton-containedSizeSmall"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Verificar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div > div > p": {
+          "alts": [],
+          "attrs": {},
+          "cls": [
+            "MuiTypography-root",
+            "MuiTypography-body1",
+            "recargaValueTxt",
+            "css-ahj2mt-MuiTypography-root"
+          ],
+          "label": "",
+          "tag": "p",
+          "text": "MXN 15"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(8) > div:nth-of-type(1) > div > div > img": {
+          "alts": [],
+          "attrs": {
+            "alt": "Metodo Pago"
+          },
+          "cls": [
+            "MuiBox-root",
+            "css-1ei6iyw"
+          ],
+          "label": "",
+          "tag": "img",
+          "text": ""
+        },
+        "input[placeholder=\"Correo electrónico\"]": {
+          "alts": [
+            "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > input"
+          ],
+          "attrs": {
+            "placeholder": "Correo electrónico",
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "ymanzon@gmail.com"
+        }
+      },
+      "id": "94d2xa7o",
+      "name": "Flujo 02/12/26, 1:07 p.m.",
+      "script": "goto(\"http://localhost:3000/\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"1000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"0000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"0104\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"1995\")\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"ymanzon@gmail.com\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(8) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(10) > div\")"
+    },
+    {
+      "created": 1796238488758,
+      "fp": {
+        "#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Recargar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "PROCEDER AL PAGO"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0104"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1995"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeSmall",
+            "MuiButton-containedSizeSmall"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Verificar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(2) > div > div > div > p": {
+          "alts": [],
+          "attrs": {},
+          "cls": [
+            "MuiTypography-root",
+            "MuiTypography-body1",
+            "recargaValueTxt",
+            "css-ahj2mt-MuiTypography-root"
+          ],
+          "label": "",
+          "tag": "p",
+          "text": "MXN 15"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img": {
+          "alts": [],
+          "attrs": {
+            "alt": "Metodo Pago"
+          },
+          "cls": [
+            "MuiBox-root",
+            "css-1ei6iyw"
+          ],
+          "label": "",
+          "tag": "img",
+          "text": ""
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Continuar"
+        },
+        "input[placeholder=\"Correo electrónico\"]": {
+          "alts": [
+            "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > input"
+          ],
+          "attrs": {
+            "placeholder": "Correo electrónico",
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "paving_verbally285@simplelogin.com"
+        }
+      },
+      "id": "yl7jcvbr",
+      "name": "Flujo 02/12/26, 1:08 p.m.",
+      "script": "goto(\"http://localhost:3000/\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"1000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"0000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"0104\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"1995\")\n\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\npress(\"Tab\", \"input[placeholder=\\\"Correo electrónico\\\"]\")\n\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(2) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")"
+    },
+    {
+      "created": 1796238834692,
+      "fp": {
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Finalizar"
+        },
+        "body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiIconButton-root",
+            "MuiIconButton-sizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": ""
+        },
+        "text='Sí, cancelar'": {
+          "alts": [
+            "body > div:nth-of-type(3) > div:nth-of-type(3) > div > div > button:nth-of-type(2)"
+          ],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Sí, cancelar"
+        }
+      },
+      "id": "jqw3j2wr",
+      "name": "Flujo 02/12/26, 1:13 p.m.",
+      "script": "goto(\"http://localhost:3000/\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"1000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"0000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"0104\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"1995\")\n\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\npress(\"Tab\", \"input[placeholder=\\\"Correo electrónico\\\"]\")\n\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(2) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")\n\nclick(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button\")\nclick(\"text='Sí, cancelar'\")\nwait_url(\"/transporte_checkout/error\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button\")\nwait_url(\"/recargas\")"
+    },
+    {
+      "created": 1796239055500,
+      "fp": {
+        "#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Recargar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "PROCEDER AL PAGO"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0104"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1995"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeSmall",
+            "MuiButton-containedSizeSmall"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Verificar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(3) > div > div > div > p": {
+          "alts": [],
+          "attrs": {},
+          "cls": [
+            "MuiTypography-root",
+            "MuiTypography-body1",
+            "recargaValueTxt",
+            "css-ahj2mt-MuiTypography-root"
+          ],
+          "label": "",
+          "tag": "p",
+          "text": "MXN 20"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img": {
+          "alts": [],
+          "attrs": {
+            "alt": "Metodo Pago"
+          },
+          "cls": [
+            "MuiBox-root",
+            "css-1ei6iyw"
+          ],
+          "label": "",
+          "tag": "img",
+          "text": ""
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Finalizar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Continuar"
+        },
+        "body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiIconButton-root",
+            "MuiIconButton-sizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": ""
+        },
+        "input[placeholder=\"Correo electrónico\"]": {
+          "alts": [
+            "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > input"
+          ],
+          "attrs": {
+            "placeholder": "Correo electrónico",
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "paving_verbally285@simplelogin.com"
+        },
+        "text='Sí, cancelar'": {
+          "alts": [
+            "body > div:nth-of-type(3) > div:nth-of-type(3) > div > div > button:nth-of-type(2)"
+          ],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Sí, cancelar"
+        }
+      },
+      "id": "b3dnyf8f",
+      "name": "Flujo 02/12/26, 1:17 p.m.",
+      "script": "goto(\"http://localhost:3000/\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"1000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"0000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"0104\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"1995\")\npress(\"Tab\", \"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\")\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\npress(\"Tab\", \"input[placeholder=\\\"Correo electrónico\\\"]\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(3) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")\nclick(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button\")\nclick(\"text='Sí, cancelar'\")\nwait_url(\"/transporte_checkout/error\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button\")\nwait_url(\"/recargas\")"
     }
   ],
   "plugins": [
