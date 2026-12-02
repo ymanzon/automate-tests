@@ -80,16 +80,16 @@ const lib = (function makeLib(R) {
 
 // Datos: se ejecuta el test una vez por fila. Edita este arreglo o cárgalo desde tu propio CSV.
 const rows: Record<string, string>[] = [
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mexico City,Guadalajara,Tijuana,Mérida"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Puebla,Monterrey,Cancun,Toluca"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Oaxaca,Chihuahua,San Luis Potosi,Queretaro"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mérida,Guadalajara,Chihuahua,Monterrey"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Cancun,Toluca,Queretaro,Veracruz"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Monterrey,Mérida,Toluca,Guadalajara"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Puebla,San Luis Potosi,Veracruz,Mérida"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Queretaro,Monterrey,Guadalajara,Veracruz"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Mexico City,Cancun,Toluca,Chihuahua"},
-  {"listado_de_ciudades_para_visitar_en_mexico_con_monumentos":"Oaxaca,Monterrey,San Luis Potosi,Veracruz"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Berlin"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Tokyo"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Moscow"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Delhi"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Paris"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Cairo"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Beijing"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Seoul"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Sao Paulo"},
+  {"lista_ciudades_mas_importantes_geopoliticos":"Buenos Aires"},
 ];
 
 for (const [i, rowVars] of rows.entries()) {
@@ -97,9 +97,9 @@ for (const [i, rowVars] of rows.entries()) {
     const vars: Record<string, any> = { ...rowVars, row: i + 1, rows: rows.length, seed: 0 };
     await page.goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN");
     await page.locator("#sb_form_q").first().fill("");
-    await page.locator("#sb_form_q").first().pressSequentially(`informacion de '${lib.str(vars.listado_de_ciudades_para_visitar_en_mexico_con_monumentos)}'`, { delay: 50 });
+    await page.locator("#sb_form_q").first().pressSequentially(`cuando fue creada la ciudad de '${lib.str(vars.lista_ciudades_mas_importantes_geopoliticos)}'`, { delay: 50 });
     await page.locator("#sb_form_q").first().press("Enter");
     await page.waitForURL(new RegExp("/search"));
-    await page.waitForTimeout(Math.round(Number(lib.random(10, 15)) * 1000));
+    await page.waitForTimeout(Math.round(Number(lib.random(15, 20)) * 1000));
   });
 }

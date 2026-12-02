@@ -1,6 +1,6 @@
 goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN")
 fill("#sb_form_q", "")
-type("#sb_form_q", "informacion de '{listado_de_ciudades_para_visitar_en_mexico_con_monumentos}'")
+type("#sb_form_q", "cuando fue creada la ciudad de '{lista_ciudades_mas_importantes_geopoliticos}'")
 press("Enter", "#sb_form_q")
 wait_url("/search")
-sleep({random(10,15)})
+sleep({random(15,20)})
