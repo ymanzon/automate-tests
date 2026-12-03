@@ -80,16 +80,16 @@ const lib = (function makeLib(R) {
 
 // Datos: se ejecuta el test una vez por fila. Edita este arreglo o cárgalo desde tu propio CSV.
 const rows: Record<string, string>[] = [
-  {"lista_ciudades_mas_importantes_geopoliticos":"Berlin"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Tokyo"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Moscow"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Delhi"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Paris"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Cairo"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Beijing"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Seoul"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Sao Paulo"},
-  {"lista_ciudades_mas_importantes_geopoliticos":"Buenos Aires"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Great Gatsby"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"To Kill a Mockingbird"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"1984"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Pride and Prejudice"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Moby-Dick"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Catcher in the Rye"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"One Hundred Years of Solitude"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Lord of the Rings"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Odyssey"},
+  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Crime and Punishment"},
 ];
 
 for (const [i, rowVars] of rows.entries()) {
@@ -97,7 +97,7 @@ for (const [i, rowVars] of rows.entries()) {
     const vars: Record<string, any> = { ...rowVars, row: i + 1, rows: rows.length, seed: 0 };
     await page.goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN");
     await page.locator("#sb_form_q").first().fill("");
-    await page.locator("#sb_form_q").first().pressSequentially(`cuando fue creada la ciudad de '${lib.str(vars.lista_ciudades_mas_importantes_geopoliticos)}'`, { delay: 50 });
+    await page.locator("#sb_form_q").first().pressSequentially(`quien y cuando se escribio  '${lib.str(vars.listado_de_mejores_historias_creadas_por_la_humanidad)}'`, { delay: 50 });
     await page.locator("#sb_form_q").first().press("Enter");
     await page.waitForURL(new RegExp("/search"));
     await page.waitForTimeout(Math.round(Number(lib.random(15, 20)) * 1000));

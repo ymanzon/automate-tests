@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test("Flujo 02/12/26, 1:17 p.m.", async ({ page }) => {
-  await page.goto("http://localhost:3000/");
+  await page.goto("https://checkout-qroo-dev.transporte.mrptechnology.mx");
   await page.locator("#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button").first().click();
   await page.waitForURL(new RegExp("/recargas"));
   await page.locator("#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input").first().fill("1000");
