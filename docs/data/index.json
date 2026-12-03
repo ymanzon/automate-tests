@@ -1,7 +1,306 @@
 {
  "v": 1,
- "updated": 1796317039079,
+ "updated": 1796334109181,
  "runs": [
+  {
+   "id": "8749fw3c",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796334049629,
+   "ms": 41657,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 177,
+    "skipped": 175,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "w176tujr",
+   "flowId": "b3dnyf8f",
+   "flowName": "GENERAR ORDEN TARJETA VIRTUAL",
+   "startedAt": 1796333306747,
+   "ms": 718396,
+   "status": "failed",
+   "error": "Fila 28: Paso 17 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 1,
+    "passed": 27,
+    "rows": 65,
+    "skipped": 37,
+    "steps": 25,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "0vq7iz2v",
+   "flowId": "b3dnyf8f",
+   "flowName": "GENERAR ORDEN TARJETA VIRTUAL",
+   "startedAt": 1796333271955,
+   "ms": 18737,
+   "status": "failed",
+   "error": "Fila 1: Paso 17 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 0,
+    "rows": 65,
+    "skipped": 64,
+    "steps": 25,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "3jvdrzt2",
+   "flowId": "jqw3j2wr",
+   "flowName": "Flujo 02/12/26, 1:13 p.m.",
+   "startedAt": 1796322912905,
+   "ms": 777,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 21,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "1cgaxzb4",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796322104343,
+   "ms": 284114,
+   "status": "failed",
+   "error": "Fila 10: Paso 18 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 9,
+    "rows": 177,
+    "skipped": 167,
+    "steps": 25,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "scxjgl5y",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796322046632,
+   "ms": 19002,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 1,
+    "passed": 0,
+    "rows": 177,
+    "skipped": 176,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "7p9pp9mr",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796321371916,
+   "ms": 846,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 65,
+    "skipped": 64,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "iewxce4e",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796320970994,
+   "ms": 349896,
+   "status": "failed",
+   "error": "Fila 14: Paso 22 (wait_url(\"/transporte_checkout/error\")): La URL no contiene \"/transporte_checkout/error\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 13,
+    "rows": 65,
+    "skipped": 51,
+    "steps": 25,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "glscfmat",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796320726073,
+   "ms": 115721,
+   "status": "failed",
+   "error": "Fila 5: Paso 17 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 4,
+    "rows": 70,
+    "skipped": 65,
+    "steps": 25,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "c3nid954",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796320675228,
+   "ms": 6853,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 70,
+    "skipped": 69,
+    "steps": 24,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "8133yyvw",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796320583383,
+   "ms": 26832,
+   "status": "failed",
+   "error": "Fila 1: Paso 24 (sleep({random(1)})): random() recibe 0 o 2 argumentos: random() o random(min, max)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 0,
+    "rows": 70,
+    "skipped": 69,
+    "steps": 24,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "ku6w6iy7",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796320011683,
+   "ms": 119626,
+   "status": "failed",
+   "error": "Fila 10: Paso 13 (click(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")): Elemento no encontrado o no visible: #root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img",
+   "stats": {
+    "failed": 1,
+    "healed": 1,
+    "passed": 9,
+    "rows": 104,
+    "skipped": 94,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "doathfwe",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796319948604,
+   "ms": 39102,
+   "status": "failed",
+   "error": "Fila 3: Paso 15 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 2,
+    "rows": 104,
+    "skipped": 101,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "jbyk32tf",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796319665651,
+   "ms": 22567,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 118,
+    "skipped": 116,
+    "steps": 21,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "0y8h2imy",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796319634274,
+   "ms": 29797,
+   "status": "failed",
+   "error": "Fila 2: Paso 15 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 1,
+    "rows": 118,
+    "skipped": 116,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "3yx7ao5h",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796318859924,
+   "ms": 10917,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "844wf2d4",
+   "flowId": "b3dnyf8f",
+   "flowName": "Flujo 02/12/26, 1:17 p.m.",
+   "startedAt": 1796318814318,
+   "ms": 15689,
+   "status": "failed",
+   "error": "Paso 15 (wait_url(\"/transporte_checkout/checkout\")): La URL no contiene \"/transporte_checkout/checkout\" (actual: https://checkout-qroo-dev.transporte.mrptechnology.mx/recargas)",
+   "stats": {
+    "failed": 1,
+    "healed": 0,
+    "passed": 0,
+    "rows": 1,
+    "skipped": 0,
+    "steps": 21,
+    "stopped": 0
+   }
+  },
   {
    "id": "o6wer56l",
    "flowId": "b3dnyf8f",

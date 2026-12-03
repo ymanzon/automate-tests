@@ -435,6 +435,8 @@
     },
     {
       "created": 1796239055500,
+      "csv": "val1,val2,val3,val4,email\n1000,0000,0000,0253,pruebauser18@yopmail.com\n1000,0000,0000,0254,pruebaemail@yopmail.com\n1000,0000,0000,0255,pruebaemail2@yopmail.com\n1000,0000,0102,4404,3151521fa7@emailinbo.live\n1000,0000,0000,0090,bae8b9102e@webxio.pro\n1000,0000,0000,0129,5d3c51a3cb@webxio.pro\n1000,0000,0000,0130,d5ddf77de7@webxio.pro\n1000,0000,0000,0208,memomatos123@gmail.com\n1000,0000,0000,0224,pruebauser12@yopmail.com\n1000,0000,0000,0225,pruebauser13@yopmail.com\n1000,0000,0000,0228,pruebauser15@yopmail.com\n1000,0000,0000,0249,pruebauser16@yopmail.com\n1000,0000,0000,0252,pruebauser17@yopmail.com\n1000,0000,0010,0363,d14311cb-0fc4-45b4-a7fa-4a01702bb30f@simplelogin.com\n1000,0000,0010,0366,memomatos1234@gmail.com\n1000,0000,0090,1222,d14311cb-0fc4-45b4-a7fa-4a01702bb30@simplelogin.com\n1000,0000,0090,1223,d14311cb-0fc4-45b4-a7fa-4a01702bb0@simplelogin.com\n1000,0000,0090,1224,disband_skilled706@simplelogin.com\n1000,0000,0090,1225,glove_superglue944@simplelogin.com\n1000,0000,0090,1226,glove_superglue944.9@simplelogin.com\n1000,0000,0093,2293,diagram_jelly653@simplelogin.com\n1000,0000,0093,2315,2898533360@emailax.pro\n1000,0000,0000,0126,a5695efafb@webxio.pro\n1000,0000,0070,1095,c8a12948de@emailax.pro\n1000,0000,0094,4344,luis.ronquillo4@mrptechnology.mx\n1000,0000,0102,4405,0ff783b73c@emailinbo.live\n1000,0000,0102,4407,test-t6wq1j5pk@srv1.mail-tester.com\n1000,0000,0102,4408,ritec67771@robustq.com\n1000,0000,0102,4409,wofid38463@robustq.com\n1000,0000,0104,1996,taxob46988@digeros1.com\n1000,0000,0000,0127,b18f1e9680@webxio.pro\n1000,0000,0000,0131,santiago.huchin@mrptechnology.mx\n1000,0000,0000,0155,bamcyuc00@gmail.com\n1000,0000,0000,0156,anandr0522@gmail.com\n1000,0000,0000,0167,mnltorres@gmail.com\n1000,0000,0000,0168,644066e414@webxio.pro\n1000,0000,0000,0336,ing.felipe.dzul@gmail.com\n1000,0000,0000,0214,pruebauser2@yopmail.com\n1000,0000,0000,0215,pruebauser3@yopmail.com\n1000,0000,0000,0216,pruebauser4@yopmail.com\n1000,0000,0000,0217,pruebauser5@yopmail.com\n1000,0000,0000,0218,pruebauser6@yopmail.com\n1000,0000,0000,0219,pruebauser7@yopmail.com\n1000,0000,0000,0220,pruebauser8@yopmail.com\n1000,0000,0000,0221,pruebauser9@yopmail.com\n1000,0000,0000,0222,pruebauser10@yopmail.com\n1000,0000,0000,0223,pruebauser11@yopmail.com\n1000,0000,0000,0337,eduardo.argaez.mrp@gmail.com\n1000,0000,0093,2321,william.cauich10@gmail.com\n1000,0000,0093,3341,lugomartinm@gmail.com\n1000,0000,0094,4390,chapas.isomeros.0p@icloud.com\n1000,0000,0102,4403,ce2f65343c@emailinbo.live\n1000,0000,0104,1990,perenganito.mrp38805@gmail.com\n1000,0000,0104,1995,paving_verbally285@simplelogin.com\n1000,0000,0104,1997,tester.app.lider@gmail.com\n1000,0000,0000,0117,chebeomar@gmail.com\n1000,0000,0000,0279,nxz6zrmhrp@privaterelay.appleid.com\n1000,0000,0094,4345,59c6fe282e@emailinbo.live\n1000,0000,0094,4346,davidrealpozodev@gmail.com\n1000,0000,0094,4347,b2a64ee156@emailinbo.live\n1000,0000,0094,4348,siglo.hombruna-0m@icloud.com\n1000,0000,0102,4400,6304786cd0@emailinbo.live\n1000,0000,0102,4401,bf2613516e@emailinbo.live\n1000,0000,0102,4402,04ed6e890b@emailinbo.live\n1000,0000,0104,1988,xefohog433@hiringview.com",
+      "dataSource": "csv",
       "fp": {
         "#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button": {
           "alts": [],
@@ -650,8 +652,242 @@
         }
       },
       "id": "b3dnyf8f",
-      "name": "Flujo 02/12/26, 1:17 p.m.",
-      "script": "goto(\"https://checkout-qroo-dev.transporte.mrptechnology.mx\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"1000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"0000\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"0104\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"1995\")\npress(\"Tab\", \"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\")\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"paving_verbally285@simplelogin.com\")\npress(\"Tab\", \"input[placeholder=\\\"Correo electrónico\\\"]\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(3) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")\nclick(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button\")\nclick(\"text='Sí, cancelar'\")\nwait_url(\"/transporte_checkout/error\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button\")\nwait_url(\"/recargas\")"
+      "name": "GENERAR ORDEN TARJETA VIRTUAL",
+      "script": "goto(\"https://checkout-qroo-dev.transporte.mrptechnology.mx\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"{val1}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"{val2}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"{val3}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"{val4}\")\npress(\"Tab\", \"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\")\nfill(\"input[placeholder=\\\"Correo electrónico\\\"]\", \"{email}\")\npress(\"Tab\", \"input[placeholder=\\\"Correo electrónico\\\"]\")\nsleep({random(1,5)})\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(3) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nsleep({random(1, 6)})\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")\nclick(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button\")\nclick(\"text='Sí, cancelar'\")\nsleep({random(2, 6)})\nwait_url(\"/transporte_checkout/error\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button\")\nsleep({random(1, 6)})\nwait_url(\"/recargas\")"
+    },
+    {
+      "created": 1796321442679,
+      "id": "27k5cdil",
+      "name": "CREARORDEN_TARJETAS",
+      "script": ""
+    },
+    {
+      "created": 1796321746934,
+      "csv": "val1,val2,val3,val4,cvv\n5000,0000,0000,0015,933\n5000,0000,0000,0016,589\n5000,0000,0000,0018,510\n5000,0000,0000,0010,193\n5000,0000,0000,0017,956\n5000,0000,0000,0019,580\n5000,0000,0000,0100,681\n5000,0000,0000,0094,401\n5000,0000,0000,0095,356\n5000,0000,0000,0102,160\n5000,0000,0000,0096,575\n5000,0000,0000,0098,598\n5000,0000,0000,0101,806\n5000,0000,0000,0099,210\n5000,0000,0000,0097,607\n5000,0000,0000,0108,110\n5000,0000,0000,0107,314\n5000,0000,0000,0106,255\n5000,0000,0000,0105,934\n5000,0000,0000,0001,358\n5000,0000,0000,0003,715\n5000,0000,0000,0002,688\n5000,0000,0000,0000,754\n5000,0000,0000,0005,405\n5000,0000,0000,0022,667\n5000,0000,0000,0028,798\n5000,0000,0000,0029,470\n5000,0000,0000,0081,283\n5000,0000,0000,0118,452\n5000,0000,0000,0116,265\n5000,0000,0000,0195,649\n5000,0000,0000,0224,602\n5000,0000,0000,0219,151\n5000,0000,0000,0211,472\n5000,0000,0000,0213,583\n5000,0000,0000,0215,569\n5000,0000,0000,0212,855\n5000,0000,0000,0217,461\n5000,0000,0000,0221,535\n5000,0000,0000,0209,805\n5000,0000,0000,0220,831\n5000,0000,0000,0226,974\n5000,0000,0000,0214,185\n5000,0000,0000,0218,424\n5000,0000,0000,0222,782\n5000,0000,0000,0156,440\n5000,0000,0000,0223,749\n5000,0000,0000,0216,665\n5000,0000,0000,0225,409\n5000,0000,0000,0227,371\n5000,0000,0000,0210,407\n5000,0000,0063,2185,979\n5000,0000,0063,2122,653\n5000,0000,0063,2123,992\n5000,0000,0063,2124,782\n5000,0000,0063,2125,544\n5000,0000,0063,2126,869\n5000,0000,0063,2127,433\n5000,0000,0063,2128,672\n5000,0000,0063,2129,213\n5000,0000,0063,2130,948\n5000,0000,0063,2131,997\n5000,0000,0063,2132,311\n5000,0000,0063,2133,262\n5000,0000,0063,2134,521\n5000,0000,0063,2135,998\n5000,0000,0063,2136,668\n5000,0000,0063,2137,998\n5000,0000,0063,2113,803\n5000,0000,0063,2044,666\n5000,0000,0063,2098,940\n5000,0000,0063,2099,624\n5000,0000,0063,2100,272\n5000,0000,0063,2101,237\n5000,0000,0063,2102,615\n5000,0000,0063,2104,190\n5000,0000,0063,2105,114\n5000,0000,0063,2111,943\n5000,0000,0063,2112,240\n5000,0000,0063,2114,521\n5000,0000,0063,2115,596\n5000,0000,0063,2116,505\n5000,0000,0063,2117,334\n5000,0000,0063,2118,405\n5000,0000,0063,2119,676\n5000,0000,0063,2120,885\n5000,0000,0063,2121,324\n5000,0000,0063,1211,544\n5000,0000,0063,1121,212\n5000,0000,0063,1118,801\n5000,0000,0063,1119,281\n5000,0000,0063,1120,963\n5000,0000,0063,1122,668\n5000,0000,0063,1123,356\n5000,0000,0063,1124,912\n5000,0000,0063,1125,871\n5000,0000,0063,1126,773\n5000,0000,0063,1127,775\n5000,0000,0063,1128,696\n5000,0000,0063,1129,285\n5000,0000,0063,1130,325\n5000,0000,0063,1131,523\n5000,0000,0063,1132,613\n5000,0000,0063,1133,894\n5000,0000,0063,1134,778\n5000,0000,0063,1137,782\n5000,0000,0063,2053,290\n5000,0000,0063,2050,460\n5000,0000,0063,2051,705\n5000,0000,0063,2052,681\n5000,0000,0063,2055,949\n5000,0000,0063,2056,736\n5000,0000,0063,2057,754\n5000,0000,0063,2058,279\n5000,0000,0063,2059,547\n5000,0000,0063,2060,314\n5000,0000,0063,2061,563\n5000,0000,0063,2062,489\n5000,0000,0063,2063,375\n5000,0000,0063,2064,858\n5000,0000,0063,2068,347\n5000,0000,0063,2065,144\n5000,0000,0063,2066,155\n5000,0000,0063,2067,876\n5000,0000,0063,2069,385\n5000,0000,0063,2070,379\n5000,0000,0063,2071,853\n5000,0000,0063,2072,786\n5000,0000,0063,2073,184\n5000,0000,0063,2074,511\n5000,0000,0074,1826,655\n5000,0000,0074,1829,839\n5000,0000,0074,1831,243\n5000,0000,0060,1095,703\n5000,0000,0063,2075,143\n5000,0000,0063,2076,824\n5000,0000,0060,1090,735\n5000,0000,0060,1091,111\n5000,0000,0060,1092,492\n5000,0000,0060,1097,451\n5000,0000,0060,1098,114\n5000,0000,0060,1099,465\n5000,0000,0060,1100,385\n5000,0000,0060,1101,363\n5000,0000,0060,1102,355\n5000,0000,0060,1103,331\n5000,0000,0060,1104,667\n5000,0000,0060,1105,614\n5000,0000,0060,1106,154\n5000,0000,0064,4183,704\n5000,0000,0064,4184,796\n5000,0000,0064,4185,930\n5000,0000,0064,4186,491\n5000,0000,0064,4187,434\n5000,0000,0064,4188,214\n5000,0000,0064,4189,416\n5000,0000,0064,4190,900\n5000,0000,0064,4191,445\n5000,0000,0064,4192,412\n5000,0000,0064,4199,773\n5000,0000,0064,4200,766\n5000,0000,0064,4201,748\n5000,0000,0064,4202,705\n5000,0000,0064,4203,860\n5000,0000,0064,4207,418\n5000,0000,0064,4209,486\n5000,0000,0064,4212,780\n5000,0000,0064,4213,887\n5000,0000,0010,0755,583\n5000,0000,0064,4197,921\n5000,0000,0064,4198,628\n5000,0000,0010,0753,109\n5000,0000,0010,0756,312\n5000,0000,0010,0759,462\n5000,0000,0010,0757,810\n5000,0000,0010,0763,725\n5000,0000,0010,0761,612",
+      "dataSource": "csv",
+      "fp": {
+        "#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Recargar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "PROCEDER AL PAGO"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input",
+            "css-1x5jdmq"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "5000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input",
+            "css-1x5jdmq"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0000"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input",
+            "css-1x5jdmq"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "0074"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input": {
+          "alts": [],
+          "attrs": {
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input",
+            "css-1x5jdmq"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "1831"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeSmall",
+            "MuiButton-containedSizeSmall"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Verificar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(2) > div > div > div > p": {
+          "alts": [],
+          "attrs": {},
+          "cls": [
+            "MuiTypography-root",
+            "MuiTypography-body1",
+            "recargaValueTxt",
+            "css-9l3uo3"
+          ],
+          "label": "",
+          "tag": "p",
+          "text": "MXN 15"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img": {
+          "alts": [],
+          "attrs": {
+            "alt": "Metodo Pago"
+          },
+          "cls": [
+            "MuiBox-root",
+            "css-1ei6iyw"
+          ],
+          "label": "",
+          "tag": "img",
+          "text": ""
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Finalizar"
+        },
+        "#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Continuar"
+        },
+        "body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button": {
+          "alts": [],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiIconButton-root",
+            "MuiIconButton-sizeMedium",
+            "css-1ycfw70"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": ""
+        },
+        "input[placeholder=\"CVV\"]": {
+          "alts": [
+            "#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > input"
+          ],
+          "attrs": {
+            "placeholder": "CVV",
+            "type": "text"
+          },
+          "cls": [
+            "MuiInputBase-input",
+            "MuiOutlinedInput-input",
+            "css-1x5jdmq"
+          ],
+          "label": "",
+          "tag": "input",
+          "text": "243"
+        },
+        "text='Sí, cancelar'": {
+          "alts": [
+            "body > div:nth-of-type(3) > div:nth-of-type(3) > div > div > button:nth-of-type(2)"
+          ],
+          "attrs": {
+            "type": "button"
+          },
+          "cls": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-containedSizeLarge"
+          ],
+          "label": "",
+          "tag": "button",
+          "text": "Sí, cancelar"
+        }
+      },
+      "id": "s894qag3",
+      "name": "TARJETAS_FISICAS",
+      "script": "goto(\"https://checkout-qroo-dev.transporte.mrptechnology.mx/\")\nclick(\"#root > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(2) > div > button\")\nsleep({random(1, 5)})\nwait_url(\"/recargas\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > input\", \"{val1}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > input\", \"{val2}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div > input\", \"{val3}\")\nfill(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\", \"{val4}\")\npress(\"Tab\", \"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(4) > div > div > input\")\nfill(\"input[placeholder=\\\"CVV\\\"]\", \"{cvv}\")\npress(\"Tab\", \"input[placeholder=\\\"CVV\\\"]\")\nsleep({random(1, 5)})\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > button\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div:nth-of-type(2) > div > div > div > p\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(9) > div:nth-of-type(1) > div > div > img\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(11) > div > button\")\nsleep({random(1, 5)})\nwait_url(\"/transporte_checkout/checkout\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > button\")\nclick(\"body > div:nth-of-type(2) > div:nth-of-type(3) > div > h2 > button\")\nclick(\"text='Sí, cancelar'\")\nsleep({random(1, 5)})\nwait_url(\"/transporte_checkout/error\")\nclick(\"#root > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > button\")\nwait_url(\"/recargas\")"
     }
   ],
   "plugins": [
