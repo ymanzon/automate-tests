@@ -1,7 +1,160 @@
 {
  "v": 1,
- "updated": 1796334109181,
+ "updated": 1796354966398,
  "runs": [
+  {
+   "id": "es4n5082",
+   "flowId": "e9ntpo51",
+   "flowName": "REWARDS (IA 1)",
+   "startedAt": 1796354504711,
+   "ms": 217980,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 9,
+    "rows": 9,
+    "skipped": 0,
+    "steps": 6,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "ak5o4nid",
+   "flowId": "e9ntpo51",
+   "flowName": "REWARDS (IA 1)",
+   "startedAt": 1796354208659,
+   "ms": 232418,
+   "status": "passed",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 10,
+    "rows": 10,
+    "skipped": 0,
+    "steps": 6,
+    "stopped": 0
+   }
+  },
+  {
+   "id": "qb2iubhl",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796337210074,
+   "ms": 86946,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 177,
+    "skipped": 175,
+    "steps": 32,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "qdx3qmcx",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796337119123,
+   "ms": 39587,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 177,
+    "skipped": 175,
+    "steps": 30,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "30tlpclj",
+   "flowId": "b3dnyf8f",
+   "flowName": "GENERAR ORDEN TARJETA VIRTUAL",
+   "startedAt": 1796337011299,
+   "ms": 15896,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 65,
+    "skipped": 64,
+    "steps": 31,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "l0bmx0l0",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796336472211,
+   "ms": 35775,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 177,
+    "skipped": 176,
+    "steps": 30,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "i3dplkdu",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796336395072,
+   "ms": 1999,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 177,
+    "skipped": 176,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "v19c2lqg",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796336337258,
+   "ms": 33122,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 1,
+    "rows": 177,
+    "skipped": 175,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
+  {
+   "id": "nasqu6h6",
+   "flowId": "s894qag3",
+   "flowName": "TARJETAS_FISICAS",
+   "startedAt": 1796335548884,
+   "ms": 7526,
+   "status": "stopped",
+   "stats": {
+    "failed": 0,
+    "healed": 0,
+    "passed": 0,
+    "rows": 177,
+    "skipped": 176,
+    "steps": 25,
+    "stopped": 1
+   }
+  },
   {
    "id": "8749fw3c",
    "flowId": "s894qag3",

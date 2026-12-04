@@ -80,16 +80,15 @@ const lib = (function makeLib(R) {
 
 // Datos: se ejecuta el test una vez por fila. Edita este arreglo o cárgalo desde tu propio CSV.
 const rows: Record<string, string>[] = [
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Great Gatsby"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"To Kill a Mockingbird"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"1984"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Pride and Prejudice"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Moby-Dick"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Catcher in the Rye"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"One Hundred Years of Solitude"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Lord of the Rings"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"The Odyssey"},
-  {"listado_de_mejores_historias_creadas_por_la_humanidad":"Crime and Punishment"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"La caverna de las Luces Espejismo"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"El Archipiélago de las Niebla"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"El Valle del Eco Perdido"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"La Montaña de los Susurros"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"El Lago de los Fantasmas"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"La Ruta de los Cielos Rojos"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"El Bosque de los Suspiros"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"La Ciudad Subterránea de Azur"},
+  {"listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano":"La Estación de los Vientos Eternos"},
 ];
 
 for (const [i, rowVars] of rows.entries()) {
@@ -97,7 +96,7 @@ for (const [i, rowVars] of rows.entries()) {
     const vars: Record<string, any> = { ...rowVars, row: i + 1, rows: rows.length, seed: 0 };
     await page.goto("https://www.bing.com/search?FORM=U523DF&PC=U536&q=&PC=U316&FORM=CHROMN");
     await page.locator("#sb_form_q").first().fill("");
-    await page.locator("#sb_form_q").first().pressSequentially(`quien y cuando se escribio  '${lib.str(vars.listado_de_mejores_historias_creadas_por_la_humanidad)}'`, { delay: 50 });
+    await page.locator("#sb_form_q").first().pressSequentially(`donde se encuentra '${lib.str(vars.listado_de_lugares_no_explorados_en_el_mundo_por_el_ser_humano)}'`, { delay: 50 });
     await page.locator("#sb_form_q").first().press("Enter");
     await page.waitForURL(new RegExp("/search"));
     await page.waitForTimeout(Math.round(Number(lib.random(15, 20)) * 1000));
